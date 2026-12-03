@@ -2,33 +2,11 @@
 #include "Rectangle.h"
 #include "Triangle.h"
 
-
-#define ENTIER int
-#define ZERO  0
-
-#define GUZ
-
 int main() {
     // variables
-    ENTIER largeur=ZERO;
+    int largeur=0;
     int hauteur=0;
     int cote = 0;
-
-#ifdef  GUZ
-    printf("Salut guz\n");
-#endif
-
-#ifdef _WIN32
-    printf("Tu es su windows")
-#endif
-#ifdef __APPLE__
-    printf("Tu es sur mac\n");
-#endif
-
-
-
-
-
 
     printf("Donnez la largeur");
     scanf("%d", &largeur);
